@@ -1,0 +1,16 @@
+{
+  "credentials": {
+    "email": "${TRELLO_EMAIL}",
+    "password": "${TRELLO_PASSWORD}"
+  },
+  "board": {
+    "title": "Automation Test Board",
+    "duplicateTitle": "Automation Test Board",
+    "emptyTitle": ""
+  },
+  "urls": {
+    "baseUrl": "https://trello.com",
+    "boardUrlPattern": "/b/"
+  }
+}
+
